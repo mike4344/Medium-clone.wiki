@@ -8,7 +8,7 @@ Feature List:
 
    iii. Permissions: 
 
-   iv. Personal Profile:
+   iv. Possible Personal Profile:
 
    v. Demo login:
 
@@ -31,8 +31,6 @@ Feature List:
        o. Delete Story
        p. Possible Report
 
-   ii. Seed Stories:
-
 3. Commenting on stories
   i. Create a Comment:
   
@@ -40,7 +38,7 @@ Feature List:
      a. Profile Pic of Commenter
      b. Comment date
      c. Comment Content
-     d. Expandable
+     d. Possible Expandable
      e. Replies 
   iii. Update Comment:
 
