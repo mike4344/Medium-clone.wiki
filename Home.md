@@ -1,102 +1,80 @@
 Welcome to the Medium-clone wiki!
-Feature List:
-1. Account Creation:
+# MVP Feature List
 
-   i. Create an account: 
+
+
+## 1. Account Creation.
+
+   i. Create an account.
     
-   ii. Log in/out:
+   ii. Log in/out.
 
-   iii. Permissions: 
+   iii. Permissions.
 
-   iv. Possible Personal Profile:
+   iv. Possible Personal Profile.
 
-   v. Demo login:
+   v. Demo login.
 
-2. Stories: 
-   
-   i. Create a Story:
-       a. Title
-       b. SubTitle
-       c. Content
-       d. Author: link to follow
-       e. Estimated read time/ Date
-       f. Picture
-       g. Tagged categories: link to topics and categories
-       h. sidebar comments and likes: link to commenting on stories
-       i. Possible social media link
-       j. Possible schedule post
-       k. Possible Highlights and most popular highlights 
-       l. Possible GUI editing updates
-       m. Update Story
-       o. Delete Story
-       p. Possible Report
+## 2. Stories:
+ 
+   i. Authorized Users can create a story.
 
-3. Commenting on stories
-  i. Create a Comment:
+   ii. Users can read a story.
+
+   iii. Authorized Users can edit or delete a story.
+
+## 3. Commenting on stories.
+
+  i. Authorized User can comment on a story or another comment thread.
   
-  ii. Read a Comment:
-     a. Profile Pic of Commenter
-     b. Comment date
-     c. Comment Content
-     d. Possible Expandable
-     e. Replies 
-  iii. Update Comment:
+  ii. User can view comments alongside the story.
+    
+  iii. Authorized User can edit or delete their own comment.
 
-  iv. Delete Comment: 
+## 4. Follows and Feeds.
  
-   v. Possible Report Comment:
+  i. Authorized User can follow/unfollow another User.
 
-  vi. Comment on a Comment:
+  ii. Authorized Users can see the followed Users stories.
 
-  vii. Likes: link to likes
+  iii. Authorized Users will have curated feeds.
 
-4. Follows and Feeds
+  iv: Users will see trending stories.
+
+## 5. Likes.
+   
+   i. Authorized Users can like/unlike comments/stories.
  
-  i. Follow Author:
+   ii. Users can see how many likes are on a story/comment.
 
-  ii. User sees who is following them:
-
-  iii. Deleting a follow:
-
-  iv. Possible Block list:
-
-  v. Feed: 
-      a. Following feed
-      b. Trending feed
-      c. Possible Sponsored Content 
-      d. Possible Category Feed: Possible spin button
-      e. Possible Customize your feed using filters 
-      f. Possible Friends of Friends 
-      g. Possible Search
-
-5. Likes
+## 6. (Bonus) Topics and Categories.
    
-   i. Like/Unlike comments/stories 
- 
-   ii. Display Who liked the content
+   i. Authorized Users can tag/label stories with topic/categories.
 
-6. (Bonus) Topics and Categories
+   ii. Users can view topics/categories.
+
+## 7. (Bonus) Bookmarks.
    
-   i. Categories page
+   i. Authorized User can bookmark a story.
 
-   ii. Topics to follow
+   ii. Authorized Users can view their bookmarked stories.
 
-   iii. Topic Nesting
+## 8. Production README.
+     
+  i. Brief explanation of what the app is and does.
 
-   iv. Tags: link to stories 
+  ii. How to start development environment.
 
-   v. Possible Topic have its own route
+  iii. Technologies used.
 
-7. (Bonus) Bookmarks
-   
-    i. Create a bookmark
+  iv. Link to live site.
 
-    ii. Read Bookmark list
+  v. Link to Wiki docs.
 
-    iii. Delete Bookmark
+  vi. Discussion of two features that show off the team's technical abilities.
 
-    iv. Possible Recently viewed 
+  vii. Discussion of both challenges faced and the way the team solved them.
 
-    v. Possible Archive
+  viii. Code snippets to highlight the best code.
 
-    vi. Possible Highlights 
+
