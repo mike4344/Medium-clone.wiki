@@ -1,11 +1,11 @@
 # Stories
-##Create Story
+## Create Story
 >* As a logged in user, I want to be able to post new stories
 >>* When I am on the new stories page:
 >>>* I can write and submit a new story 
 >>>>* So that I can share my story and content with other Users
 
-##Viewing Story
+## Viewing Story
 >* As a logged in or logged out user, I want to be able to view a selection of the most recent Stories.
 >> * When I am on The stories page:
 >>>*I can view the most recently posted Stories
@@ -16,13 +16,13 @@
 >>>* I can view the content Of a story as well as associated comments and likes
 >>>>* So that I can read and interact with the thoughts of my friends, and add my own thoughts in the Comments.
 
-##Updating Story 
+## Updating Story 
 >* As a logged in user, I want to be able to edit my Story by clicking an Edit button associated with the Story anywhere that Story appears.
 >>* When I'm on the /story, /story/:id, or /users/:id/story pages:
 >>>*I can click "Edit" to make permanent changes to Story I have posted.
 >>>>*So that I can fix any errors I make in my Story .
 
-##Deleting Story
+## Deleting Story
 >* As a logged in user, I want to be able to delete my Story by clicking a Delete button associated with the Story anywhere that Story appears.
 >>* When I'm on the /story, /story/:id, or /users/:id/story pages:
 >>>*I can click "Delete" to permanently delete a Story I have posted.
