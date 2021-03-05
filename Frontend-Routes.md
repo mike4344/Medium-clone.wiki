@@ -14,10 +14,10 @@ This page displays a signup form
 * To an unauthorized user this page displays the top ten trending stories and their associated likes as well as the navigation bar with login/signup, search bar and logo linking to homepage. 
 * To an authorized user this page displays displays the top ten trending stories as well as a curated feed of stories as well as the navigation bar with logout, User features drop down menu, search bar and logo linking to homepage. 
 > * `GET /`
-# `/stories`
+# `/stories-create`
 This page displays the story creation form which an authorized user can create there own story as well as the navigation bar
-> * `GET /stories`
-> * `POST /stories`
+> * `GET /stories-create`
+> * `POST /stories-create`
 # `/stories/:id`
 This page displays a specific story along with all relevant content, comments, likes, suggested stories, author information, follow button and navigation bar
 > * `GET /stories/:id`
