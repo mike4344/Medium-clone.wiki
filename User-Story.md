@@ -29,3 +29,28 @@
 >>>>* So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
+
+
+
+# Follows and Feeds:
+
+## Create Follows:
+
+### -As a logged in user, I want to be able to follow certain users(optional categories).
+   -I could follow certain users when I click on the follow button. 
+    -So I could personalized my homepage with stories from users/categories of my preference. 
+
+## Viewing Follows and Feeds:
+### -As a logged in user, I want to be able to view a list of users and their stories in my homepage and feeds.
+    -When I am on my homepage I could see a list of users that I am following(optional categories).
+    -Also, on my homepage, I would be able to see my feeds with stories from users(optional categories) that I follow.
+        -So that I could be informed and easily access the new stories from the users/categories that I am following. 
+
+### -As a logged in / out user, I will be able to view a list of trending stories feeds.
+    -When I am on the homepage, I should be able to see a list of the trending(most likes/comments) stories.
+        -So that I could view which stories are currently gaining some traction from other users.
+
+## Deleting Follows and Feeds:
+### -As a logged in user, I want to be able to remove a user/categories from my follow list.
+    -When I click the unfollow button, it should remove the user from my follow list and feed.
+        -So that my homepage would no longer be populated by stories from the users/categories that I have unfollowed.
