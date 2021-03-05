@@ -31,6 +31,33 @@
 
 
 
+# Comments
+
+## Creating a Comment
+>* As an authorized user, I want to be able to comment on existing stories.
+>>* While I'm viewing a story
+>>>* I can write and submit a comment
+>>>>* So that I can share my thoughts on the story
+
+## Viewing Comments
+>* As an authorized or unauthorized user, I want to be able to view existing comments.
+>>* While I'm viewing a story
+>>>* I can see the x most recent comments
+>>>>* So that I can read and interact with other comments.
+
+## Editing Comments
+>* As an authorized user, I want to be able to edit comments that I've created.
+>>* While I'm viewing a story
+>>>* I can see all comments and edit my own comments
+>>>>* So that I can fix any mistakes I may have made in the creation of the comment.
+
+## Deleting Comments
+>* As an authorized user, I want to be able to delete comments I've created and comments on stories that I've created.
+>>* While I'm viewing a story
+>>>* I can see all comments on the story
+>>>>* I can delete the comments if I created the story or the comment
+>>>>>* So that I can remove comments that I am authorized to if I choose.
+
 
 
 # Follows and Feeds
@@ -103,3 +130,5 @@
 >>*If I accidentally click the like button
 >>>* I would like to be able to click the button to take the like away
 >>>>* So that my account/feeds properly calibrate future suggestions based on what I've liked.
+
+
