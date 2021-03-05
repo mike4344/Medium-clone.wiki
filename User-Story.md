@@ -57,7 +57,7 @@
 
 
 
-# USERS
+# Users
 
 ## Signup
 >* As an unregistered and unauthorized user, I want to be able to sign up via a signup form.
@@ -94,7 +94,7 @@
 >>>>* So that I am not leaving my session logged in when I'm finished accessing the website.
 
 
-# LIKES
+# Likes
 ## Liking
 >* As a logged in/authorized user I want to be able to click a clearly defined like button on a story or comment to show my appreciation.
 >>* When I'm viewing a story or a comment thread
