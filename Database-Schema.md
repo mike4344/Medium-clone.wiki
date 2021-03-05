@@ -1,1 +1,1 @@
-[Animedium Database Schema](https://github.com/mike4344/Medium-clone/blob/main/Animedium%20Schema.png)
+![Animedium Database Schema](https://github.com/mike4344/Medium-clone/blob/main/Animedium%20Schema.png)
