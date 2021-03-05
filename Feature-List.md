@@ -32,27 +32,17 @@ Welcome to the Medium-clone wiki!
 >* Users can view topics/categories.
 
 ## (Bonus) Bookmarks.
-   
-   i. Authorized User can bookmark a story.
+>* Authorized User can bookmark a story.
+>* Authorized Users can view their bookmarked stories.
 
-   ii. Authorized Users can view their bookmarked stories.
-
-## 8. Production README.
-     
-  i. Brief explanation of what the app is and does.
-
-  ii. How to start development environment.
-
-  iii. Technologies used.
-
-  iv. Link to live site.
-
-  v. Link to Wiki docs.
-
-  vi. Discussion of two features that show off the team's technical abilities.
-
-  vii. Discussion of both challenges faced and the way the team solved them.
-
-  viii. Code snippets to highlight the best code.
+## Production README.
+>* Brief explanation of what the app is and does.
+>* How to start development environment.
+>* Technologies used.
+>* Link to live site.
+>* Link to Wiki docs.
+>* Discussion of two features that show off the team's technical abilities.
+>* Discussion of both challenges faced and the way the team solved them.
+>* Code snippets to highlight the best code.
 
 
