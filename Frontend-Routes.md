@@ -1,6 +1,4 @@
 
-# Frontend Routes
-
 # **User-facing routes**
 # `/login`
 **Log in page**
