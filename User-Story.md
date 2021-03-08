@@ -127,7 +127,7 @@
 >>* When I'm viewing a story or a comment thread
 >>>* I would like to see a button under the story or comment that indicates likes
 >>>>* So I can add my like to the collection of likes.
->>*If I accidentally click the like button
+>>* If I accidentally click the like button
 >>>* I would like to be able to click the button to take the like away
 >>>>* So that my account/feeds properly calibrate future suggestions based on what I've liked.
 
