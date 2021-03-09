@@ -23,12 +23,12 @@ This page displays a specific story along with all relevant content, comments, l
 > * `GET /stories/:id`
 > * `PUT /stories/:id`
 > * `DELETE /stories/:id`
-# `/user/:id`
+# `/users/:id`
 This page displays current profile information and an edit/delete profile button as well as a navigation bar
-> * `GET /user/:id`
-> * `DELETE /user/:id`
-# `/user/:id/edit`
+> * `GET /users/:id`
+> * `DELETE /users/:id`
+# `/users/:id/edit`
 This page will display a form with all current profile information in editable fields for user to update as well as a navigation bar
-> * `GET /user/:id/edit`
-> * `PUT /user/:id/edit`
+> * `GET /users/:id/edit`
+> * `PUT /users/:id/edit`
 
