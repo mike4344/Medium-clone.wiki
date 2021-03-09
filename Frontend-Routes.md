@@ -16,8 +16,8 @@ This page displays a signup form
 > * `GET /`
 # `/stories/create`
 This page displays the story creation form which an authorized user can create there own story as well as the navigation bar
-> * `GET /stories-create`
-> * `POST /stories-create`
+> * `GET /stories/create`
+> * `POST /stories/create`
 # `/stories/:id`
 This page displays a specific story along with all relevant content, comments, likes, suggested stories, author information, follow button and navigation bar
 > * `GET /stories/:id`
